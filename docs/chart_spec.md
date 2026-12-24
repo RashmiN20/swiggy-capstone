@@ -8,6 +8,8 @@
 - **Baseline:** zero, with negative scores extending left. Bar length then matches the value (lie factor 1).
 - **Colour:** one blue for the three picks and grey for the rest, a colour-blind-friendly contrast. Label Biryani "stable" and South Indian and Mughlai "conditional".
 
+Source: `outputs/part_c_scores.csv`
+
 | Cuisine | Score |
 |---|---|
 | Biryani | 0.8050 |
@@ -29,6 +31,8 @@
 - **Baseline:** both axes start at zero so that distances are not exaggerated, although a scatter plot does not strictly require it.
 - **Colour:** blue for the three picks and grey for the rest; no rainbow.
 
+Source: `outputs/part_b_cuisine_table.csv`
+
 | Cuisine | Restaurants | Mean orders |
 |---|---|---|
 | Biryani | 116 | 590.3534 |
@@ -49,6 +53,8 @@
 - **Axes:** x is price tier (price for two: Budget below INR 300, Mid INR 300 to 599, Premium INR 600 to 999, Luxe INR 1000 or more); y is mean monthly orders per restaurant (orders).
 - **Baseline:** zero, because a cut axis would exaggerate the gaps (lie factor above 1).
 - **Colour:** one blue hue, with saturation increasing from Budget to Luxe to show the order of the tiers.
+
+Source: `outputs/part_b_tier_table.csv`
 
 | Price tier | Restaurants | Mean orders |
 |---|---|---|
